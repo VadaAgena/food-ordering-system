@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Ordering System</title>
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css" />
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <style>
+        body { font-family: Arial; max-width: 600px; margin: 20px; }
+        .food-item { margin: 8px 0; }
+        .form-group { margin: 15px 0; }
+        input[type="text"] { width: 300px; padding: 5px; }
+        button { padding: 10px 20px; font-size: 16px; }
+        #orderSummary { margin-top: 20px; padding: 15px; border: 2px solid #000; }
+    </style>
+</head>
+<body>
+    <h1>Food Ordering System</h1>
+    
+    <div class="form-group">
+        <h3>Select Food Items:</h3>
+        <div class="food-item">
+            <input type="checkbox" id="chicken" value="19.99">
+            <label for="chicken">Roasted Chicken - P19.99</label>
+        </div>
+        <div class="food-item">
+            <input type="checkbox" id="spaghetti" value="15.99">
+            <label for="spaghetti">Spaghetti w/ Meatballs - P15.99</label>
+        </div>
+        <div class="food-item">
+            <input type="checkbox" id="adobo" value="24.99">
+            <label for="adobo">Pork Adobo - P24.99</label>
+        </div>
+        <div class="food-item">
+            <input type="checkbox" id="pandesal" value="10.99">
+            <label for="pandesal">Pandesal - P10.99</label>
+        </div>
+        <div class="food-item">
+            <input type="checkbox" id="cake" value="11.99">
+            <label for="cake">Chocolate Cake - P11.99</label>
+        </div>
+        <div class="food-item">
+            <input type="checkbox" id="banana" value="9.99">
+            <label for="banana">Banana Split - P9.99</label>
+        </div>
+        <div class="food-item">
+            <input type="checkbox" id="water" value="0.99">
+            <label for="water">Ice Water - P0.99</label>
+        </div>
+        <div class="food-item">
+            <input type="checkbox" id="milkshake" value="4.99">
+            <label for="milkshake">Chocolate Milkshake - P4.99</label>
+        </div>
+        <div class="food-item">
+            <input type="checkbox" id="lemonade" value="2.99">
+            <label for="lemonade">Lemonade - P2.99</label>
+        </div>
+    </div>
+
+    <div class="form-group">
+        <h3>Customer Information:</h3>
+        <label for="name">Full Name:</label><br>
+        <input type="text" id="name"><br>
+        
+        <label for="address">Delivery Address:</label><br>
+        <input type="text" id="address"><br>
+        
+        <label for="contact">Contact Number:</label><br>
+        <input type="text" id="contact">
+    </div>
+
+    <button id="orderBtn" py-click="process_order()">Place Order</button>
+
+    <div id="orderSummary"></div>
+
+    <py-script src="main.py"></py-script>
+</body>
+</html>
